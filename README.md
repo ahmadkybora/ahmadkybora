@@ -206,8 +206,8 @@ Product Development
 
 **Product Strategy**
 
-\</td>
-\<td width="33%" align="center" valign="middle">
+</td>
+<td width="33%" align="center" valign="middle">
 
 **Turning Ideas into Products**
 
