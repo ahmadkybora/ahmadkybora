@@ -251,33 +251,6 @@ Product Development
   <img src="legion.jpeg" width="100%" alt="DemonCore - World of Warcraft Legion Project"/>
 </div>
 
-I continuously explore and learn about:
-
-- Artificial Intelligence and Machine Learning
-- Deep Learning and Neural Networks
-- AI Agents and Large Language Models
-- Blockchain and Web3 Technologies
-- Distributed Systems
-- Cloud Infrastructure and DevOps
-- Scalable Backend Architecture
-- Modern Web and Mobile Technologies
-
----
-
-## 📊 GitHub Overview
-
-<div align="center">
-
-  <a href="https://github.com/ahmadkybora">
-    <img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub Profile"/>
-  </a>
-
-  <p>Explore my repositories, contributions, experiments, and open-source projects.</p>
-
-</div>
-
----
-
 ### DemonCore — Custom World of Warcraft Server
 
 An independent C++ server development project based on **World of Warcraft: Legion 7.3.5 (Build 26972)**.
@@ -299,6 +272,33 @@ The project focuses on building a customized multiplayer gaming experience with 
 `C++` `MySQL` `Linux` `Docker` `CMake` `Git`
 
 This is an independent personal development project and is not affiliated with or endorsed by Blizzard Entertainment.
+
+---
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+  <a href="https://github.com/ahmadkybora">
+    <img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub Profile"/>
+  </a>
+
+  <p>Explore my repositories, contributions, experiments, and open-source projects.</p>
+
+</div>
+
+---
+I continuously explore and learn about:
+
+- Artificial Intelligence and Machine Learning
+- Deep Learning and Neural Networks
+- AI Agents and Large Language Models
+- Blockchain and Web3 Technologies
+- Distributed Systems
+- Cloud Infrastructure and DevOps
+- Scalable Backend Architecture
+- Modern Web and Mobile Technologies
+
 
 ---
 
