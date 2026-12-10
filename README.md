@@ -1,5 +1,5 @@
  <div align="center">
-  <img src="./assets/legion-banner.png" width="100%" alt="Legion-inspired fantasy world" />
+  <img src="legion.jpeg" width="100%" alt="Legion-inspired fantasy world" />
 
   <h1>Ahmad Montazeri</h1>
   <h3>Software Engineer | Backend Developer | Game Server Developer</h3>
