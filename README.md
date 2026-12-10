@@ -35,79 +35,58 @@ I also enjoy leading teams, solving technical challenges, and building products 
 
 ## 🚀 Core Expertise
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### ⚙️ Backend Development
-- Node.js
-- NestJS
-- Python
-- C++
+- Node.js, NestJS
+- Python, C++
 - RESTful APIs
 - Microservices Architecture
-- PostgreSQL
-- MySQL
-- Redis
+- PostgreSQL, MySQL, Redis
 
 ### ☁️ DevOps & Infrastructure
-- Linux
-- Docker
-- Docker Compose
-- Nginx
-- Git
-- GitHub
-- GitLab
-- CI/CD
-- Server Administration
+- Linux, Docker, Docker Compose
+- Nginx, Git, GitHub, GitLab
+- CI/CD & Server Administration
 - Monitoring & Observability
-- Prometheus
-- Grafana
-- Loki
+- Prometheus, Grafana, Loki
 
 ### 🌐 Frontend Development
-- React.js
-- Next.js
-- JavaScript
-- TypeScript
-- HTML5 / CSS3
-- Tailwind CSS
+- React.js, Next.js
+- JavaScript, TypeScript
+- HTML5, CSS3, Tailwind CSS
 - Responsive Web Design
 
-### 📱 Mobile Application Development
-- React Native
-- Expo
+### 📱 Mobile Development
+- React Native, Expo
 - TypeScript
-- Cross-platform Application Development
+- Cross-platform Development
 - Mobile API Integration
 
-### 🤖 Artificial Intelligence & Machine Learning
-- Machine Learning
-- Deep Learning
-- Data Analysis
-- Python
-- Scikit-learn
-- TensorFlow
-- PyTorch
-- AI Integration
-- Intelligent Applications
+</td>
+<td width="50%" valign="top">
 
-### 🧠 AI Agents & AI Tools
-- AI Agents
-- LLM Integration
-- ChatGPT
-- Claude
-- DeepSeek
+### 🤖 AI & Machine Learning
+- Machine Learning & Deep Learning
+- Data Analysis
+- Python, Scikit-learn
+- TensorFlow, PyTorch
+- AI Integration & Intelligent Applications
+
+### 🧠 AI Agents & Tools
+- AI Agents & LLM Integration
+- ChatGPT, Claude, DeepSeek
 - LangChain
-- AI-assisted Software Development
+- AI-assisted Development
 - Automation & Intelligent Workflows
 
-### 🔗 Web3, Blockchain & Cryptocurrency
-- Blockchain Technology
-- Web3 Development
-- Ethereum
-- Smart Contracts
-- Solidity
-- Web3.js
-- Decentralized Applications (DApps)
-- DeFi
-- Decentralized Exchanges (DEX)
+### 🔗 Web3, Blockchain & Crypto
+- Blockchain & Web3 Development
+- Ethereum & Solidity
+- Smart Contracts, Web3.js
+- DApps, DeFi & DEX
 
 ### 🛒 E-commerce & Digital Products
 - E-commerce Platforms
@@ -116,24 +95,36 @@ I also enjoy leading teams, solving technical challenges, and building products 
 - Scalable Digital Products
 - API Integrations
 
+</td>
+</tr>
+</table>
+
 ---
 
 ## 🧑‍💼 Technical & Project Leadership
 
-Beyond software development, I have experience in:
+<table>
+<tr>
+<td width="50%" valign="top">
 
 - Technical Management
 - Project Management
 - Software Architecture
 - Team Leadership
 - Product Development
+
+</td>
+<td width="50%" valign="top">
+
 - Technical Planning
 - Problem Solving
 - Startup Development
 - Co-Founder Responsibilities
 - Turning Ideas into Products
 
----
+</td>
+</tr>
+</table>
 
 ## 🎮 Featured Project: DemonCore
 
