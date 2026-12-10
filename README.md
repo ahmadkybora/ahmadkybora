@@ -35,15 +35,6 @@ I also enjoy leading teams, solving technical challenges, and building products 
 
 ## 🚀 Core Expertise
 
-### 🌐 Frontend Development
-- React.js
-- Next.js
-- JavaScript
-- TypeScript
-- HTML5 / CSS3
-- Tailwind CSS
-- Responsive Web Design
-
 ### ⚙️ Backend Development
 - Node.js
 - NestJS
@@ -69,6 +60,15 @@ I also enjoy leading teams, solving technical challenges, and building products 
 - Prometheus
 - Grafana
 - Loki
+
+### 🌐 Frontend Development
+- React.js
+- Next.js
+- JavaScript
+- TypeScript
+- HTML5 / CSS3
+- Tailwind CSS
+- Responsive Web Design
 
 ### 📱 Mobile Application Development
 - React Native
