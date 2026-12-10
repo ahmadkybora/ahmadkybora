@@ -105,16 +105,30 @@ Developing and customizing a personal Legion server based on the TrinityCore eco
 
 ---
 
+
 <h2 align="center">📊 GitHub Overview</h2>
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ahmadkybora&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadkybora&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+  <img
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=ahmadkybora&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"
+    alt="GitHub Stats"
+  />
+  <img
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadkybora&layout=compact&theme=github_dark&hide_border=true"
+    alt="Top Languages"
+  />
 </div>
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadkybora&theme=github-compact&hide_border=true" alt="GitHub Activity Graph"/>
+  <img
+    width="95%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadkybora&theme=github-compact&hide_border=true"
+    alt="GitHub Activity Graph"
+  />
 </div>
+
 
 ---
 
