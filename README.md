@@ -222,28 +222,6 @@ Product Development
   <img src="legion.jpeg" width="100%" alt="DemonCore - World of Warcraft Legion Project"/>
 </div>
 
-### DemonCore — Custom World of Warcraft Server
-
-An independent C++ server development project based on **World of Warcraft: Legion 7.3.5 (Build 26972)**.
-
-The project focuses on building a customized multiplayer gaming experience with an emphasis on PvP gameplay, server-side systems, and modular development.
-
-**Key areas:**
-- C++ server development
-- Custom PvP gameplay
-- Battleground systems
-- Arena systems
-- Playerbots integration
-- Custom game modules
-- Server performance and infrastructure
-- Docker-based deployment
-
-**Technology Stack:**
-
-`C++` `MySQL` `Linux` `Docker` `CMake` `Git`
-
-This is an independent personal development project and is not affiliated with or endorsed by Blizzard Entertainment.
-
 ---
 
 ## 🛠️ Technologies & Tools
@@ -300,6 +278,30 @@ I continuously explore and learn about:
   <p>Explore my repositories, contributions, experiments, and open-source projects.</p>
 
 </div>
+
+---
+
+### DemonCore — Custom World of Warcraft Server
+
+An independent C++ server development project based on **World of Warcraft: Legion 7.3.5 (Build 26972)**.
+
+The project focuses on building a customized multiplayer gaming experience with an emphasis on PvP gameplay, server-side systems, and modular development.
+
+**Key areas:**
+- C++ server development
+- Custom PvP gameplay
+- Battleground systems
+- Arena systems
+- Playerbots integration
+- Custom game modules
+- Server performance and infrastructure
+- Docker-based deployment
+
+**Technology Stack:**
+
+`C++` `MySQL` `Linux` `Docker` `CMake` `Git`
+
+This is an independent personal development project and is not affiliated with or endorsed by Blizzard Entertainment.
 
 ---
 
