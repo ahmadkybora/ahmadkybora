@@ -34,9 +34,9 @@ I also enjoy leading teams, solving technical challenges, and building products 
 ---
 ## 🚀 Core Expertise
 
-\<table width="100%" align="center">
-\<tr>
-\<td width="33%" align="center" valign="top">
+<table width="100%" align="center">
+<tr>
+<td width="33%" align="center" valign="top">
 
 ### ⚙️ Backend Development
 
@@ -50,8 +50,8 @@ Microservices
 
 PostgreSQL · MySQL · Redis
 
-\</td>
-\<td width="33%" align="center" valign="top">
+</td>
+<td width="33%" align="center" valign="top">
 
 ### ☁️ DevOps & Infrastructure
 
@@ -65,8 +65,8 @@ CI/CD · Server Administration
 
 Prometheus · Grafana · Loki
 
-\</td>
-\<td width="33%" align="center" valign="top">
+</td>
+<td width="33%" align="center" valign="top">
 
 ### 🌐 Frontend Development
 
@@ -80,10 +80,10 @@ Tailwind CSS
 
 Responsive Web Design
 
-\</td>
-\</tr>
-\<tr>
-\<td width="33%" align="center" valign="top">
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
 
 ### 📱 Mobile Development
 
@@ -95,8 +95,8 @@ Cross-platform Development
 
 Mobile API Integration
 
-\</td>
-\<td width="33%" align="center" valign="top">
+</td>
+<td width="33%" align="center" valign="top">
 
 ### 🤖 AI & Machine Learning
 
@@ -110,7 +110,8 @@ TensorFlow · PyTorch
 
 AI Integration
 
-\</td> \<td width="33%" align="center" valign="top">
+</td> 
+<td width="33%" align="center" valign="top">
 
 ### 🧠 AI Agents & Tools
 
@@ -124,10 +125,10 @@ AI-assisted Development
 
 Automation & Workflows
 
-\</td>
-\</tr>
-\<tr>
-\<td width="33%" align="center" valign="top">
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
 
 ### 🔗 Web3 & Blockchain
 
@@ -139,8 +140,8 @@ Smart Contracts · Web3.js
 
 DApps · DeFi · DEX
 
-\</td>
-\<td width="33%" align="center" valign="top">
+</td>
+<td width="33%" align="center" valign="top">
 
 ### 🛒 E-commerce
 
@@ -154,8 +155,8 @@ Scalable Digital Products
 
 API Integrations
 
-\</td>
-\<td width="33%" align="center" valign="top">
+</td>
+<td width="33%" align="center" valign="top">
 
 ### 🧑‍💼 Technical Leadership
 
@@ -169,39 +170,39 @@ Team Leadership
 
 Product Development
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🎯 Management & Problem Solving
 
-\<table width="100%" align="center">
-\<tr>
-\<td width="33%" align="center" valign="middle">
+<table width="100%" align="center">
+<tr>
+<td width="33%" align="center" valign="middle">
 
 **Project Planning**
 
-\</td>
-\<td width="33%" align="center" valign="middle">
+</td>
+<td width="33%" align="center" valign="middle">
 
 **Problem Solving**
 
-\</td>
-\<td width="33%" align="center" valign="middle">
+</td>
+<td width="33%" align="center" valign="middle">
 
 **Startup Development**
 
-\</td>
-\</tr>
-\<tr>
-\<td width="33%" align="center" valign="middle">
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="middle">
 
 **Co-Founder**
 
-\</td>
-\<td width="33%" align="center" valign="middle">
+</td>
+<td width="33%" align="center" valign="middle">
 
 **Product Strategy**
 
@@ -210,9 +211,9 @@ Product Development
 
 **Turning Ideas into Products**
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 
 ## 🎮 Featured Project: DemonCore
