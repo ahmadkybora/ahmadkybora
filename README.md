@@ -215,13 +215,6 @@ Product Development
 </tr>
 </table>
 
-
-## 🎮 Featured Project: DemonCore
-
-<div align="center">
-  <img src="legion.jpeg" width="100%" alt="DemonCore - World of Warcraft Legion Project"/>
-</div>
-
 ---
 
 ## 🛠️ Technologies & Tools
@@ -252,7 +245,11 @@ Product Development
 
 ---
 
-## 📚 Continuous Learning
+## 🎮 Featured Project: DemonCore
+
+<div align="center">
+  <img src="legion.jpeg" width="100%" alt="DemonCore - World of Warcraft Legion Project"/>
+</div>
 
 I continuously explore and learn about:
 
