@@ -32,99 +32,188 @@ My experience covers multiple areas of technology, from web and mobile applicati
 I also enjoy leading teams, solving technical challenges, and building products from idea to implementation.
 
 ---
-
 ## 🚀 Core Expertise
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table width="100%" align="center">
+\<tr>
+\<td width="33%" align="center" valign="top">
 
 ### ⚙️ Backend Development
-- Node.js, NestJS
-- Python, C++
-- RESTful APIs
-- Microservices Architecture
-- PostgreSQL, MySQL, Redis
+
+Node.js · NestJS
+
+Python · C++
+
+RESTful APIs
+
+Microservices
+
+PostgreSQL · MySQL · Redis
+
+\</td>
+\<td width="33%" align="center" valign="top">
 
 ### ☁️ DevOps & Infrastructure
-- Linux, Docker, Docker Compose
-- Nginx, Git, GitHub, GitLab
-- CI/CD & Server Administration
-- Monitoring & Observability
-- Prometheus, Grafana, Loki
+
+Linux · Docker
+
+Docker Compose · Nginx
+
+Git · GitHub · GitLab
+
+CI/CD · Server Administration
+
+Prometheus · Grafana · Loki
+
+\</td>
+\<td width="33%" align="center" valign="top">
 
 ### 🌐 Frontend Development
-- React.js, Next.js
-- JavaScript, TypeScript
-- HTML5, CSS3, Tailwind CSS
-- Responsive Web Design
+
+React.js · Next.js
+
+JavaScript · TypeScript
+
+HTML5 · CSS3
+
+Tailwind CSS
+
+Responsive Web Design
+
+\</td>
+\</tr>
+\<tr>
+\<td width="33%" align="center" valign="top">
 
 ### 📱 Mobile Development
-- React Native, Expo
-- TypeScript
-- Cross-platform Development
-- Mobile API Integration
 
-</td>
-<td width="50%" valign="top">
+React Native
+
+Expo · TypeScript
+
+Cross-platform Development
+
+Mobile API Integration
+
+\</td>
+\<td width="33%" align="center" valign="top">
 
 ### 🤖 AI & Machine Learning
-- Machine Learning & Deep Learning
-- Data Analysis
-- Python, Scikit-learn
-- TensorFlow, PyTorch
-- AI Integration & Intelligent Applications
+
+Machine Learning
+
+Deep Learning · Data Analysis
+
+Python · Scikit-learn
+
+TensorFlow · PyTorch
+
+AI Integration
+
+\</td> \<td width="33%" align="center" valign="top">
 
 ### 🧠 AI Agents & Tools
-- AI Agents & LLM Integration
-- ChatGPT, Claude, DeepSeek
-- LangChain
-- AI-assisted Development
-- Automation & Intelligent Workflows
 
-### 🔗 Web3, Blockchain & Crypto
-- Blockchain & Web3 Development
-- Ethereum & Solidity
-- Smart Contracts, Web3.js
-- DApps, DeFi & DEX
+AI Agents · LLM Integration
 
-### 🛒 E-commerce & Digital Products
-- E-commerce Platforms
-- Online Payment Systems
-- Business Automation
-- Scalable Digital Products
-- API Integrations
+ChatGPT · Claude · DeepSeek
 
-</td>
-</tr>
-</table>
+LangChain
+
+AI-assisted Development
+
+Automation & Workflows
+
+\</td>
+\</tr>
+\<tr>
+\<td width="33%" align="center" valign="top">
+
+### 🔗 Web3 & Blockchain
+
+Blockchain · Web3
+
+Ethereum · Solidity
+
+Smart Contracts · Web3.js
+
+DApps · DeFi · DEX
+
+\</td>
+\<td width="33%" align="center" valign="top">
+
+### 🛒 E-commerce
+
+E-commerce Platforms
+
+Online Payment Systems
+
+Business Automation
+
+Scalable Digital Products
+
+API Integrations
+
+\</td>
+\<td width="33%" align="center" valign="top">
+
+### 🧑‍💼 Technical Leadership
+
+Technical Management
+
+Project Management
+
+Software Architecture
+
+Team Leadership
+
+Product Development
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 🧑‍💼 Technical & Project Leadership
+## 🎯 Management & Problem Solving
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table width="100%" align="center">
+\<tr>
+\<td width="33%" align="center" valign="middle">
 
-- Technical Management
-- Project Management
-- Software Architecture
-- Team Leadership
-- Product Development
+**Project Planning**
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="33%" align="center" valign="middle">
 
-- Technical Planning
-- Problem Solving
-- Startup Development
-- Co-Founder Responsibilities
-- Turning Ideas into Products
+**Problem Solving**
 
-</td>
-</tr>
-</table>
+\</td>
+\<td width="33%" align="center" valign="middle">
+
+**Startup Development**
+
+\</td>
+\</tr>
+\<tr>
+\<td width="33%" align="center" valign="middle">
+
+**Co-Founder**
+
+\</td>
+\<td width="33%" align="center" valign="middle">
+
+**Product Strategy**
+
+\</td>
+\<td width="33%" align="center" valign="middle">
+
+**Turning Ideas into Products**
+
+\</td>
+\</tr>
+\</table>
+
 
 ## 🎮 Featured Project: DemonCore
 
