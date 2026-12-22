@@ -1,4 +1,3 @@
- 
 <div align="center">
   <img src="ahmad-portfolio-banner.jpg" width="100%" alt="Ahmad Montazeri - Software Engineer Portfolio" />
 
@@ -29,7 +28,9 @@ I enjoy building scalable applications, designing backend systems, exploring eme
 
 My experience covers multiple areas of technology, from web and mobile application development to AI, blockchain, infrastructure, and software architecture.
 
-I also enjoy leading teams, solving technical challenges, and building products from idea to implementation.
+I also build multiplayer game servers in **C++** and develop **3D games** for browsers and Linux desktops using TypeScript, PlayCanvas, and Electron.
+
+I enjoy leading teams, solving technical challenges, and building products from idea to implementation.
 
 ---
 ## 🚀 Core Expertise
@@ -172,6 +173,41 @@ Product Development
 
 </td>
 </tr>
+<tr>
+<td width="33%" align="center" valign="top">
+
+### 🖥️ Desktop Applications
+
+Electron · TypeScript
+
+Linux x64 Packaging
+
+Docker Build Environments
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🎮 Game Development
+
+PlayCanvas · WebGL
+
+3D Animation · Game Controls
+
+Multiplayer Clients
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### ⚔️ Game Servers
+
+AzerothCore · C++ · MySQL
+
+WotLK 3.3.5a · Legion 7.3.5
+
+Custom Modules · Playerbots
+
+</td>
+</tr>
 </table>
 
 ---
@@ -229,6 +265,9 @@ Product Development
   <br/>
   <img src="https://skillicons.dev/icons?i=reactnative" alt="React Native"/>
 
+  <h3>Desktop & Game Development</h3>
+  <img src="https://skillicons.dev/icons?i=electron,typescript,cpp,cmake,linux" alt="Electron, TypeScript, C++, CMake and Linux"/>
+
   <h3>Backend & Databases</h3>
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mysql,redis,mongodb" alt="Backend Technologies"/>
 
@@ -245,13 +284,13 @@ Product Development
 
 ---
 
-## 🎮 Featured Project: DemonCore
+## 🎮 Featured Game Projects
+
+### DemonCore — World of Warcraft Legion 7.3.5
 
 <div align="center">
   <img src="legion.jpeg" width="100%" alt="DemonCore - World of Warcraft Legion Project"/>
 </div>
-
-### DemonCore — Custom World of Warcraft Server
 
 An independent C++ server development project based on **World of Warcraft: Legion 7.3.5 (Build 26972)**.
 
@@ -271,7 +310,29 @@ The project focuses on building a customized multiplayer gaming experience with 
 
 `C++` `MySQL` `Linux` `Docker` `CMake` `Git`
 
-This is an independent personal development project and is not affiliated with or endorsed by Blizzard Entertainment.
+### AzerothCore — Wrath of the Lich King 3.3.5a
+
+I maintain a separate **World of Warcraft 3.3.5a** server based on **AzerothCore**. My work includes configuring the server, building C++ modules, and testing gameplay with automated players.
+
+- Manage world and authentication services on Linux
+- Integrate and test the Playerbots and Hero Warfare modules
+- Build the server and its modules with CMake
+
+`AzerothCore` `C++` `MySQL` `CMake` `Linux`
+
+*Both World of Warcraft server projects are independent personal projects and are not affiliated with or endorsed by Blizzard Entertainment.*
+
+---
+
+### Warmap — 3D Multiplayer Game & Desktop App
+
+I built **Warmap** as a 3D multiplayer game with a shared TypeScript client for the browser and desktop. I use **Electron** to run the game in a native desktop window and **Electron Packager** to produce a Linux x64 application.
+
+- Render 3D environments and animate characters and mounts with PlayCanvas
+- Connect the browser and desktop clients to the same Colyseus game server
+- Package the desktop app through a Docker-based build workflow
+
+`TypeScript` `PlayCanvas` `Electron` `Colyseus` `Node.js` `Docker` `Linux`
 
 ---
 
