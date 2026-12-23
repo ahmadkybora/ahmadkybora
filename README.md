@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="ahmad-portfolio-banner.jpg" width="100%" alt="Ahmad Montazeri - Software Engineer Portfolio" />
+  <img src="11.png" width="100%" alt="Ahmad Montazeri - Software Engineer Portfolio" />
 
   <h1>Ahmad Montazeri</h1>
   <h3>Software Engineer | Technical Manager | Project Manager | Co-Founder</h3>
